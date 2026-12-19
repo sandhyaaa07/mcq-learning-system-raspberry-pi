@@ -6,6 +6,7 @@ A touch-based MCQ learning system for students: teachers upload a PDF of questio
 **Guide:** Associate Prof. Dhara Dave · **HoD:** Dr. Hasmukh Koringa
 
 **Live demo (admin panel):** https://mcq-learning-system-raspberry-pi.onrender.com/
+**Sandhya Kumari's portfolio:** https://sandhya-07-portfolio.vercel.app/ — Embedded Systems projects (Raspberry Pi, Arduino, Embedded C, Python, IoT) by Sandhya Kumari, GEC Bhavnagar.
 **Full project report:** [`docs/DE_2B__Report.pdf`](docs/DE_2B__Report.pdf)
 
 ## How it works
